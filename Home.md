@@ -1,8 +1,10 @@
 Welcome to the r-oe12-food-drink wiki!
-**Members:**
+
+## **Members:**
 Phạm Tùng Lâm
 
-**Requirement**
+## **Requirement**
+
 Foods & Drinks
 
 [Normal User]
@@ -37,5 +39,6 @@ Foods & Drinks
 - Send email to admin with order
 - Send statistic of order to admin at end of month
 
-**Redmine**
+## **Redmine**
+
 https://edu-redmine.framgia.vn/projects/r-oe12-food-drink
